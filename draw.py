@@ -285,12 +285,12 @@ LEADS = [
 
 # 22 more stories for the text grid: (region, headline, source)
 GRID = [
-    ("GAZA", "MSF: 2 staff killed in Gaza; charity toll 17", "REUTERS"),
+    ("UKRAINE", "Zelenskyy urges US to press Putin on war", "AP"),
     ("UKRAINE", "Ukraine 'sank Russian warship at Libyan base'", "AP"),
     ("SPAIN", "Spain votes Sunday; 14 dead on migrant boat", "REUTERS"),
     ("GREECE", "2 migrants dead, 41 rescued off Gavdos", "REUTERS"),
     ("HONDURAS", "Bus plunges into a ravine: 9 dead, 28 hurt", "REUTERS"),
-    ("PERU", "Peru helicopter crash: 8 dead in rescue mission", "AP"),
+    ("USA", "Vesia agrees $39m Mets contract", "ESPN"),
     ("IRAN", "Iran urges Iraq to reject US interference", "REUTERS"),
     ("SAUDI", "Pakistan, Turkey pledge support to Saudi Arabia", "AP"),
     ("COSTA RICA", "UN expert Albanese denied entry to Costa Rica", "AP"),
@@ -322,14 +322,13 @@ UTC_STRIP = ("THE DAY IN UTC  —  DAWN: KUNAR BLAST REPORTED  ·  MORNING: TAIW
              "POLLS OPEN  ·  MIDDAY: KAMCHATKA M6.7, 13:15  ·  AFTERNOON: RIYADH "
              "INTERCEPT; ALBANIA CLASHES  ·  EVENING: VICTORIA LANDSLIDE CALLED")
 
-DATE_CHECK = ("DATE CHECK — What we left out, and why: United Fidelity Bank, "
-              "closed Fri 27 Nov ($5.9bn, biggest US failure since Apr 2024); "
-              "NZ final count, Fri 27 Nov, Luxon loses majority; US trade "
-              "deficit $149.5bn, reported Fri 27 Nov; Kuwait drone attack, 2 "
-              "Italians killed, Thu 26 Nov; Trump's call to probe GDP figures, "
-              "26 Nov; Stewart-Cousins died Fri 27 Nov; WWE star Bronson "
-              "Reed died Fri 27 Nov. All first reported before Saturday "
-              "28 November 2026.")
+DATE_CHECK = ("DATE CHECK — What we left out, and why: United Fidelity Bank "
+              "closed Fri 27 Nov ($5.9bn); NZ final count Fri 27 Nov; US trade "
+              "deficit $149.5bn, Fri 27 Nov; Kuwait drone attack Thu 26 Nov; "
+              "Trump GDP probe call, 26 Nov; Stewart-Cousins died Fri 27 Nov; "
+              "Bronson Reed died Fri 27 Nov; Peru helicopter crash Thu 26 Nov; "
+              "MSF clinic strike Fri 27 Nov. All first reported before Sat "
+              "28 Nov 2026.")
 
 
 def draw_card(draw, x, y, w, h, lead):

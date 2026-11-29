@@ -101,15 +101,15 @@ M6.7 quake shakes Kamchatka (CONFIRMED); court rejects Argentina
 Falklands bid 18-3 (OFFICIAL); US disables second blockade-runner
 (REPORTED); Macy's 100th parade marches at last (CONFIRMED); cyber hits UK
 benefits and USAF cloud (REPORTED); cult pastor guilty over 123 deaths
-(OFFICIAL). Text grid (22): Gaza MSF toll 17; Ukraine warship claim in
-Libya; Spain votes Sunday + Canaries migrant boat; Greece rescues; Honduras
-bus crash; Peru helicopter crash; Iran urges Iraq; Pakistan/Turkey back
-Saudi; Albanese denied entry; Black Friday $13.1bn record; Wall Street best
-week; LA M5.0 quake; EPA Iowa tests; Shiffrin 2nd at Killington; Utah 12-0;
-Supreme Court assault-weapons bans; Pakistan PM calls astronaut aboard
-Tiangong; Zapatistas Tour for Life; Colorado certifies vote; cargo ship
-boarded off Yemen; China warplanes around Taiwan; Ohio State routs Michigan
-45-0.
+(OFFICIAL). Text grid (22): Zelenskyy urges US to press Putin; Ukraine
+warship claim in Libya; Spain votes Sunday + Canaries migrant boat; Greece
+rescues; Honduras bus crash; Vesia agrees $39m Mets contract; Iran urges
+Iraq; Pakistan/Turkey back Saudi; Albanese denied entry; Black Friday
+$13.1bn record; Wall Street best week; LA M5.0 quake; EPA Iowa tests;
+Shiffrin 2nd at Killington; Utah 12-0; Supreme Court assault-weapons bans;
+Pakistan PM calls astronaut in orbit; Zapatistas Tour for Life; Colorado
+certifies vote; cargo ship boarded off Yemen; China warplanes around
+Taiwan; Ohio State routs Michigan 45-0.
 
 Counts: 35 stories, 27 countries, 8 regions (Middle East, Asia, Oceania,
 Europe, North America, South America, Africa, South Atlantic), 9 fields
@@ -165,14 +165,15 @@ Victoria landslide called (ABC/AAP 28 Nov).
 Text-grid audit — each of the 22 grid stories, first reported Sat 28 Nov
 2026 unless noted:
 
-1. Gaza MSF toll 17 — MSF statement Sat 28 Nov (Reuters, 28 Nov).
+1. Zelenskyy urges US to press Putin — AP news summary, Sat 28 Nov.
 2. Ukraine warship claim in Libya — Zelenskyy said Sat 28 Nov (Reuters, 28 Nov).
 3. Spain votes Sunday + Canaries boat — Reuters podcast 28 Nov; 14 dead on
    the migrant boat reported Sat 28 Nov.
 4. Greece rescues — Greek coast guard Sat 28 Nov (Reuters, 28 Nov).
 5. Honduras bus crash — happened Saturday in Honduras (Reuters; the crash
    is a Sat 28 Nov local-time event).
-6. Peru helicopter crash — Sat 28 Nov wires.
+6. Vesia agrees $39m Mets contract — ESPN/theScore transaction tracker,
+   Nov 28 (agreement reported Sat 28 Nov).
 7. Iran urges Iraq — Reuters, Sat 28 Nov.
 8. Pakistan/Turkey pledge support to Saudi — AP, Sat 28 Nov.
 9. Albanese denied entry to Costa Rica — AP wire, Sat 28 Nov.
@@ -195,7 +196,7 @@ Text-grid audit — each of the 22 grid stories, first reported Sat 28 Nov
 22. Ohio State routs Michigan 45-0 — game played Sat 28 Nov (Michigan
     Athletics 28 Nov 16:09; Detroit Free Press, 28 Nov).
 
-## DATE CHECK — stories deliberately left OUT (7)
+## DATE CHECK — stories deliberately left OUT (9)
 
 - **United Fidelity Bank** — closed by US regulators on **Friday 27 Nov**
   (OCC/FDIC, Fri evening; CNN URL dated 27 Nov). Branches reopened Sat 28
@@ -212,6 +213,13 @@ Text-grid audit — each of the 22 grid stories, first reported Sat 28 Nov
 - **WWE star Bronson Reed** — died **Fri 27 Nov** (WWE announced it
   Friday; the announcement was dated 28 Nov in some feeds, but the death
   itself was Friday).
+- **Peru helicopter crash** — crashed **Thu 26 Nov** night in the VRAEM
+  (reported missing Thursday night; wreckage found Fri 27 Nov; defence
+  ministry statement Friday; 8 dead, pilot sole survivor).
+- **MSF clinic strike, Gaza** — the strike that killed two MSF watchmen
+  happened **Fri 27 Nov** night (MSF's own statement: "on Friday, 27
+  November 2026"; announced Sat 28 Nov; toll of MSF colleagues killed
+  rises to 17).
 
 ## How it is built
 
