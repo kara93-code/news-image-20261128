@@ -106,9 +106,10 @@ Libya; Spain votes Sunday + Canaries migrant boat; Greece rescues; Honduras
 bus crash; Peru helicopter crash; Iran urges Iraq; Pakistan/Turkey back
 Saudi; Albanese denied entry; Black Friday $13.1bn record; Wall Street best
 week; LA M5.0 quake; EPA Iowa tests; Shiffrin 2nd at Killington; Utah 12-0;
-Supreme Court assault-weapons bans; Stewart-Cousins dies; Zapatistas Tour
-for Life; Colorado certifies vote; cargo ship boarded off Yemen; China
-warplanes around Taiwan; Bronson Reed dies at 38.
+Supreme Court assault-weapons bans; Pakistan PM calls astronaut aboard
+Tiangong; Zapatistas Tour for Life; Colorado certifies vote; cargo ship
+boarded off Yemen; China warplanes around Taiwan; Ohio State routs Michigan
+45-0.
 
 Counts: 35 stories, 27 countries, 8 regions (Middle East, Asia, Oceania,
 Europe, North America, South America, Africa, South Atlantic), 9 fields
@@ -161,14 +162,40 @@ polls open (28 Nov); MIDDAY Kamchatka M6.7 at 13:15 UTC (USGS 28 Nov);
 AFTERNOON Riyadh intercept + Albania clashes (Reuters 28 Nov); EVENING
 Victoria landslide called (ABC/AAP 28 Nov).
 
-Text-grid stories were likewise first reported on Sat 28 Nov (AP/Reuters
-wires of 28 Nov, incl. the Gaza MSF report, the Spain vote preview, the
-Greece rescues, the Honduras bus crash, the Peru helicopter crash, the
-Black Friday $13.1bn figure published by Adobe on Sat 28 Nov at 15:48 UTC
-— spending itself was Fri 27 Nov, the record figure was first published
-Sat 28 Nov — and the Utah 12-0 finish).
+Text-grid audit — each of the 22 grid stories, first reported Sat 28 Nov
+2026 unless noted:
 
-## DATE CHECK — stories deliberately left OUT
+1. Gaza MSF toll 17 — MSF statement Sat 28 Nov (Reuters, 28 Nov).
+2. Ukraine warship claim in Libya — Zelenskyy said Sat 28 Nov (Reuters, 28 Nov).
+3. Spain votes Sunday + Canaries boat — Reuters podcast 28 Nov; 14 dead on
+   the migrant boat reported Sat 28 Nov.
+4. Greece rescues — Greek coast guard Sat 28 Nov (Reuters, 28 Nov).
+5. Honduras bus crash — happened Saturday in Honduras (Reuters; the crash
+   is a Sat 28 Nov local-time event).
+6. Peru helicopter crash — Sat 28 Nov wires.
+7. Iran urges Iraq — Reuters, Sat 28 Nov.
+8. Pakistan/Turkey pledge support to Saudi — AP, Sat 28 Nov.
+9. Albanese denied entry to Costa Rica — AP wire, Sat 28 Nov.
+10. Black Friday $13.1bn — Adobe figure first published Sat 28 Nov 15:48
+    UTC (the spending itself was Fri 27 Nov).
+11. Wall Street best week — AP news summary, Sat 28 Nov.
+12. LA M5.0 quake — 28 Nov (reported 28 Nov 21:00 UTC).
+13. EPA Iowa tests — EPA said Saturday (AP/Reuters, 28 Nov).
+14. Shiffrin 2nd at Killington — AP wire, Sat 28 Nov.
+15. Utah 12-0 — Sat 28 Nov wires.
+16. Supreme Court assault-weapons bans — AP wire, Sat 28 Nov.
+17. Pakistan PM calls astronaut in orbit — the live call happened
+    Sat 28 Nov (AP, published 28 Nov 14:06 UTC; the Shenzhou-24 launch and
+    docking were Wed 25 Nov, not the story here).
+18. Zapatistas Tour for Life — AP wire, Sat 28 Nov.
+19. Colorado certifies 2026 vote — daily brief, Sat 28 Nov.
+20. Cargo ship boarded off Balhaf — UKMTO report Sat 28 Nov (Reuters, 28 Nov).
+21. China warplanes around Taiwan — Taiwan defence ministry Fri–Sat,
+    reported Sat 28 Nov (AP, 28 Nov).
+22. Ohio State routs Michigan 45-0 — game played Sat 28 Nov (Michigan
+    Athletics 28 Nov 16:09; Detroit Free Press, 28 Nov).
+
+## DATE CHECK — stories deliberately left OUT (7)
 
 - **United Fidelity Bank** — closed by US regulators on **Friday 27 Nov**
   (OCC/FDIC, Fri evening; CNN URL dated 27 Nov). Branches reopened Sat 28
@@ -180,6 +207,11 @@ Sat 28 Nov — and the Utah 12-0 finish).
   advance report).
 - **Kuwait drone attack** (two Italians killed) — **Thu 26 Nov**.
 - **Trump call to probe GDP figures** — **26 Nov**.
+- **NY Senate leader Andrea Stewart-Cousins** — died **Fri 27 Nov**
+  (found dead Friday; reported 27 Nov).
+- **WWE star Bronson Reed** — died **Fri 27 Nov** (WWE announced it
+  Friday; the announcement was dated 28 Nov in some feeds, but the death
+  itself was Friday).
 
 ## How it is built
 

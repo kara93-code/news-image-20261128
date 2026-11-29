@@ -301,12 +301,12 @@ GRID = [
     ("USA", "Shiffrin 2nd in giant slalom at Killington", "AP"),
     ("USA", "Utah completes perfect 12-0 season", "AP"),
     ("USA", "Supreme Court to rule on assault-weapons bans", "AP"),
-    ("USA", "NY Senate leader Andrea Stewart-Cousins dies", "GOTHAMIST"),
+    ("PAKISTAN", "Pakistan PM calls astronaut in orbit", "AP"),
     ("MEXICO", "Zapatistas begin 'Tour for Life' in Mexico", "AP"),
     ("USA", "Colorado certifies 2026 vote; Boebert unseated", "AP"),
     ("YEMEN", "Armed group boards cargo ship off Yemen", "REUTERS"),
     ("TAIWAN", "China sends 33 warplanes around Taiwan", "AP"),
-    ("USA", "WWE star Bronson Reed dies at 38", "REUTERS"),
+    ("USA", "Ohio State routs Michigan 45-0 in rivalry", "FREEP"),
 ]
 
 STATS = [
@@ -323,12 +323,13 @@ UTC_STRIP = ("THE DAY IN UTC  —  DAWN: KUNAR BLAST REPORTED  ·  MORNING: TAIW
              "INTERCEPT; ALBANIA CLASHES  ·  EVENING: VICTORIA LANDSLIDE CALLED")
 
 DATE_CHECK = ("DATE CHECK — What we left out, and why: United Fidelity Bank, "
-              "closed Fri 27 Nov by US regulators ($5.9bn, biggest US failure "
-              "since Apr 2024); New Zealand's final count, Fri 27 Nov, Luxon "
-              "loses his majority; US trade deficit $149.5bn, reported Fri 27 "
-              "Nov; the Kuwait drone attack that killed two Italians, Thu 26 "
-              "Nov; Trump's call to probe GDP figures, 26 Nov. All first "
-              "reported before Saturday 28 November 2026.")
+              "closed Fri 27 Nov ($5.9bn, biggest US failure since Apr 2024); "
+              "NZ final count, Fri 27 Nov, Luxon loses majority; US trade "
+              "deficit $149.5bn, reported Fri 27 Nov; Kuwait drone attack, 2 "
+              "Italians killed, Thu 26 Nov; Trump's call to probe GDP figures, "
+              "26 Nov; Stewart-Cousins died Fri 27 Nov; WWE star Bronson "
+              "Reed died Fri 27 Nov. All first reported before Saturday "
+              "28 November 2026.")
 
 
 def draw_card(draw, x, y, w, h, lead):
